@@ -38,9 +38,9 @@ Simulação de um estudante/desenvolvedor iniciante usando a AWS para aprender e
 
 ## Evidência
 
-![Budget configurado no gerenciamento da AWS](images/budget-gerenciamento.jpg)
-
 ![Alerta/Budget configurado](images/alerta1.png)
+
+![Budget configurado no gerenciamento da AWS](images/budget-gerenciamento.jpg)
 
 ## Por que AWS Budgets é importante?
 
